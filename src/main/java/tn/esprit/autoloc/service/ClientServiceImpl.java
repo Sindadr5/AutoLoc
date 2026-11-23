@@ -9,8 +9,9 @@ import org.springframework.transaction.annotation.Transactional;
 import tn.esprit.autoloc.domain.Client;
 import tn.esprit.autoloc.exception.DuplicateResourceException;
 import tn.esprit.autoloc.exception.ResourceNotFoundException;
-import tn.esprit.autoloc.mapper.ClientMapper;
 import tn.esprit.autoloc.repository.IClientRepository;
+
+import tn.esprit.autoloc.mapper.ClientMapper;
 import tn.esprit.autoloc.web.dto.ClientRequest;
 import tn.esprit.autoloc.web.dto.ClientResponse;
 
